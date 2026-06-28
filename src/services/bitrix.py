@@ -58,6 +58,17 @@ class BitrixSudozvonService(BitrixService):
             fields=BitrixSudozvonConstants
         )
 
+    async def change_one(self, entity_id: int, fields: dict[str, str]):
+        response = await self.send_request(
+            "crm.item.update",
+            json={
+                "entityTypeId": self.fields.entity_type_id,
+                "id": entity_id,
+                "fields": fields
+            }
+        )
+        return response
+
     async def get_all(self, start: Optional[int] = 0):
         response = await self.send_request(
             "crm.item.list",
@@ -65,6 +76,7 @@ class BitrixSudozvonService(BitrixService):
                 "entityTypeId": self.fields.entity_type_id,
                 "select": [
                     "id",
+                    self.fields.stage_id,
                     self.fields.date_application,
                     self.fields.sposob,
                     self.fields.application_type,
@@ -77,7 +89,8 @@ class BitrixSudozvonService(BitrixService):
                     self.fields.phone
                 ],
                 "filter": {
-                    "ID": 786
+                    "ID": 786,
+                    # "stageId": "DT1150_170:NEW", # только те которые на первой стадия (для тестов скрыл)
                 },
                 "start": start
             }

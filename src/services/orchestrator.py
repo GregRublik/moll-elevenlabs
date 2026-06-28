@@ -50,8 +50,16 @@ class OrchestratorService:
             delo_num=element.get(f"{self.sudozvon_service.fields.delo_num}"),
             uid=element.get(f"{self.sudozvon_service.fields.uid}"),
         )
-        print(call_data)
 
         response = await self.elevenlabs_service.outbound_call(call_data)
+        if response.get("success"): # на звонок ответили, значит сохраняем conversation_id в битрикс
+            await self.sudozvon_service.change_one(
+                element.get("id"),
+                {
+                    self.sudozvon_service.fields.conversation_id: response.get("conversation_id")
+                }
+            )
 
-        print(response)
+        # response = await self.elevenlabs_service.get_conversation("conv_0301kw4pte4kejktccsgg2k777mw")
+
+        # print(response)

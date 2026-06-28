@@ -1,6 +1,7 @@
 class BitrixSudozvonConstants:
     entity_type_id = 1150
 
+    stage_id = "stage_id" # первая стадия - "DT1150_170:NEW"
     date_application = "ufCrm155_1763362573"  # дата заявления
     sposob = "ufCrm155_1782542084670" # Как подавали заявление
     application_type = "ufCrm155_1769159279834" # Заявление
@@ -14,4 +15,5 @@ class BitrixSudozvonConstants:
 
     phone = "ufCrm155_1763364074" # номер телефона куда звонить
 
-
+    conversation_id = "ufCrm155_1782630921152" # id обсуждения
+    counter = "ufCrm155_1782631398933" # счетчик количества попыток звонков

@@ -1,0 +1,754 @@
+{
+  "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+  "agent_name": "agent_uid",
+  "conversation_product": "agent",
+  "status": "done",
+  "user_id": "+79536767195",
+  "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+  "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8",
+  "metadata": {
+    "start_time_unix_secs": 1782569592,
+    "accepted_time_unix_secs": 1782569592,
+    "call_duration_secs": 22,
+    "cost": 148,
+    "deletion_settings": {
+      "deletion_time_unix_secs": null,
+      "deleted_logs_at_time_unix_secs": null,
+      "deleted_audio_at_time_unix_secs": null,
+      "deleted_transcript_at_time_unix_secs": null,
+      "delete_transcript_and_pii": false,
+      "delete_audio": false
+    },
+    "feedback": {
+      "type": null,
+      "overall_score": null,
+      "likes": 0,
+      "dislikes": 0,
+      "rating": null,
+      "comment": null
+    },
+    "authorization_method": "signed_url",
+    "charging": {
+      "dev_discount": false,
+      "is_burst": false,
+      "tier": "creator",
+      "llm_usage": {
+        "irreversible_generation": {
+          "model_usage": {
+            "gemini-2.5-flash": {
+              "input": {
+                "tokens": 642,
+                "price": 0.0000963
+              },
+              "input_cache_read": {
+                "tokens": 2461,
+                "price": 0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0
+              },
+              "output_total": {
+                "tokens": 45,
+                "price": 0.000027
+              }
+            }
+          }
+        },
+        "initiated_generation": {
+          "model_usage": {
+            "gemini-2.5-flash": {
+              "input": {
+                "tokens": 642,
+                "price": 0.0000963
+              },
+              "input_cache_read": {
+                "tokens": 2461,
+                "price": 0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0
+              },
+              "output_total": {
+                "tokens": 45,
+                "price": 0.000027
+              }
+            }
+          }
+        }
+      },
+      "llm_price": 0.0001233,
+      "llm_charge": 0,
+      "call_charge": 148,
+      "free_minutes_consumed": 0,
+      "free_llm_dollars_consumed": 0,
+      "tts_usage": {
+        "primary_tts_model": "eleven_turbo_v2_5",
+        "total_audio_output_seconds": 15.581708333333331,
+        "total_characters": 238,
+        "per_voice_usage": [
+          {
+            "voice_id": "IO0VLmDxIb8N5msewtV4",
+            "audio_output_seconds": 15.581708333333331
+          }
+        ]
+      },
+      "asr_usage": {
+        "asr_model": "scribe_realtime",
+        "total_transcription_calls": 7,
+        "total_audio_input_seconds": 1.5759999999999998
+      }
+    },
+    "phone_call": {
+      "direction": "outbound",
+      "phone_number_id": "phnum_9001kbtxm9rwfrbszkxfpmbs0qg4",
+      "agent_number": "phone171",
+      "external_number": "+79536767195",
+      "type": "sip_trunking",
+      "call_id": "otb_5401kw4pte4metjasyfh6cdd0acq",
+      "call_sid": "SCL_hxumL3DbLg2q",
+      "sip_header_dynamic_variables": {}
+    },
+    "batch_call": null,
+    "termination_reason": "end_call tool was called.",
+    "error": null,
+    "warnings": [],
+    "main_language": "ru",
+    "rag_usage": null,
+    "text_only": false,
+    "features_usage": {
+      "language_detection": {
+        "enabled": false,
+        "used": false
+      },
+      "transfer_to_agent": {
+        "enabled": false,
+        "used": false
+      },
+      "transfer_to_number": {
+        "enabled": false,
+        "used": false
+      },
+      "multivoice": {
+        "enabled": false,
+        "used": false
+      },
+      "dtmf_tones": {
+        "enabled": true,
+        "used": false
+      },
+      "external_mcp_servers": {
+        "enabled": false,
+        "used": false
+      },
+      "pii_zrm_workspace": false,
+      "pii_zrm_agent": false,
+      "tool_dynamic_variable_updates": {
+        "enabled": false,
+        "used": false
+      },
+      "is_livekit": true,
+      "voicemail_detection": {
+        "enabled": true,
+        "used": false
+      },
+      "dtmf_input": {
+        "enabled": false,
+        "used": false
+      },
+      "workflow": {
+        "enabled": false,
+        "tool_node": {
+          "enabled": false,
+          "used": false
+        },
+        "standalone_agent_node": {
+          "enabled": false,
+          "used": false
+        },
+        "phone_number_node": {
+          "enabled": false,
+          "used": false
+        },
+        "end_node": {
+          "enabled": false,
+          "used": false
+        }
+      },
+      "agent_testing": {
+        "enabled": false,
+        "tests_ran_after_last_modification": false,
+        "tests_ran_in_last_7_days": false
+      },
+      "versioning": {
+        "enabled": true,
+        "used": false
+      },
+      "file_input": {
+        "enabled": true,
+        "used": false
+      }
+    },
+    "eleven_assistant": {
+      "is_eleven_assistant": false
+    },
+    "initiator_id": null,
+    "conversation_initiation_source": "sip_trunk",
+    "conversation_initiation_source_version": null,
+    "timezone": null,
+    "async_metadata": null,
+    "whatsapp": null,
+    "sms": null,
+    "agent_created_from": "ui",
+    "agent_last_updated_from": "ui",
+    "voice_rewards": []
+  },
+  "analysis": {
+    "evaluation_criteria_results": {},
+    "data_collection_results": {
+      "date_of_court_prikaz": {
+        "data_collection_id": "date_of_court_prikaz",
+        "value": null,
+        "json_schema": {
+          "type": "string",
+          "description": "Дата вынесения судебного приказа",
+          "enum": null,
+          "is_system_provided": false,
+          "dynamic_variable": "",
+          "allowed_values_dynamic_variable": "",
+          "constant_value": "",
+          "is_omitted": false
+        },
+        "rationale": "В разговоре подтверждается факт вынесения судебного приказа, но конкретная дата его вынесения не указана."
+      },
+      "status_of_claim": {
+        "data_collection_id": "status_of_claim",
+        "value": "Вынесен судебный приказ",
+        "json_schema": {
+          "type": "string",
+          "description": "Статус заявления",
+          "enum": [
+            "Заявление возвращено",
+            "Вынесен судебный приказ",
+            "Судебный приказ не вынесен"
+          ],
+          "is_system_provided": false,
+          "dynamic_variable": "",
+          "allowed_values_dynamic_variable": "",
+          "constant_value": "",
+          "is_omitted": false
+        },
+        "rationale": "Пользователь подтвердил, что судебный приказ был вынесен, ответив «Да, был» на вопрос агента, а затем агент подтвердил статус: «Вынесен судебный приказ»."
+      }
+    },
+    "evaluation_criteria_results_list": [],
+    "data_collection_results_list": [
+      {
+        "data_collection_id": "date_of_court_prikaz",
+        "value": null,
+        "json_schema": {
+          "type": "string",
+          "description": "Дата вынесения судебного приказа",
+          "enum": null,
+          "is_system_provided": false,
+          "dynamic_variable": "",
+          "allowed_values_dynamic_variable": "",
+          "constant_value": "",
+          "is_omitted": false
+        },
+        "rationale": "В разговоре подтверждается факт вынесения судебного приказа, но конкретная дата его вынесения не указана."
+      },
+      {
+        "data_collection_id": "status_of_claim",
+        "value": "Вынесен судебный приказ",
+        "json_schema": {
+          "type": "string",
+          "description": "Статус заявления",
+          "enum": [
+            "Заявление возвращено",
+            "Вынесен судебный приказ",
+            "Судебный приказ не вынесен"
+          ],
+          "is_system_provided": false,
+          "dynamic_variable": "",
+          "allowed_values_dynamic_variable": "",
+          "constant_value": "",
+          "is_omitted": false
+        },
+        "rationale": "Пользователь подтвердил, что судебный приказ был вынесен, ответив «Да, был» на вопрос агента, а затем агент подтвердил статус: «Вынесен судебный приказ»."
+      }
+    ],
+    "call_successful": "success",
+    "transcript_summary": "The agent, representing \"Молл,\" inquired about the issuance of a court order concerning defendant Sukhnev Sergey Leonidovich. The user confirmed that the court order had been issued, and the agent then concluded the call.",
+    "call_summary_title": "Судебный приказ статус",
+    "scoped": [],
+    "sentiment_analysis": null
+  },
+  "visited_agents": [
+    {
+      "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+      "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz"
+    }
+  ],
+  "conversation_initiation_client_data": {
+    "conversation_config_override": {
+      "asr": null,
+      "turn": null,
+      "tts": null,
+      "conversation": null,
+      "agent": null
+    },
+    "custom_llm_extra_body": {},
+    "user_id": null,
+    "source_info": {
+      "source": null,
+      "version": null
+    },
+    "branch_id": null,
+    "environment": null,
+    "starting_workflow_node_id": null,
+    "dynamic_variables": {
+      "date_application": "2026-04-27T03:00:00+03:00",
+      "sposob": "ГАС Правосудие",
+      "application_type": "Заявление о выдаче судебного приказа по досуживанию процентов",
+      "what_ask": "Направлено заявление о выдаче судебного приказа, узнать статус (вынесен ли судебный приказ и какой датой)",
+      "ishod_variant": "['Заседание назначено на какую-то конкретную дату', 'Заседание прошло', 'Заявление возвращено', 'Заявление отклонено', 'Вынесен судебный приказ', 'Заседание еще не назначено', 'Заседание уже состоялось', 'Вынесено решение', 'Информации пока нет, необходимо позвонить позднее', 'Это неверный судебный участок', 'Нужно перезвонить по другому номеру', 'Нужно перезвонить в другое время']",
+      "fio": "Сухнев Сергей Леонидович",
+      "court_name": "Судебный участок № 3 Дзержинского судебного района г. Перми Пермского края",
+      "address": "улица Барамзиной дом 70",
+      "delo_num": "",
+      "uid": "59MS0003-202-26-0000406",
+      "system__agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+      "system__agent_turns": 2,
+      "system__current_agent_turns": 2,
+      "system__current_subagent_turns": 1,
+      "system__current_agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+      "system__conversation_id": "conv_0301kw4pte4kejktccsgg2k777mw",
+      "system__call_duration_secs": 22,
+      "system__time_utc": "2026-06-27T14:13:34.813009+00:00",
+      "system__time": "Saturday, 14:13 27 June 2026",
+      "system__timezone": null,
+      "system__is_text_only": false,
+      "system__caller_id": "phone171",
+      "system__called_number": "+79536767195",
+      "system__call_sid": "SCL_hxumL3DbLg2q",
+      "system__conversation_history": "{\"x-elevenlabs-history\": true, \"entries\": [{\"role\": \"agent\", \"message\": \"\\u0417\\u0434\\u0440\\u0430\\u0432\\u0441\\u0442\\u0432\\u0443\\u0439\\u0442\\u0435! \\u042f \\u043f\\u0440\\u0435\\u0434\\u0441\\u0442\\u0430\\u0432\\u043b\\u044f\\u044e \\u0438\\u0441\\u0442\\u0446\\u0430, \\u043a\\u043e\\u043c\\u043f\\u0430\\u043d\\u0438\\u044e \\u00ab\\u041c\\u043e\\u043b\\u043b\\u00bb, \\u0437\\u0432\\u043e\\u043d\\u044e \\u043f\\u043e \\u043f\\u043e\\u0432\\u043e\\u0434\\u0443 \\u0437\\u0430\\u044f\\u0432\\u043b\\u0435\\u043d\\u0438\\u044f \\u043e \\u0432\\u044b\\u0434\\u0430\\u0447\\u0435 \\u0441\\u0443\\u0434\\u0435\\u0431\\u043d\\u043e\\u0433\\u043e \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437\\u0430,  \\u043e\\u0442\\u0432\\u0435\\u0442\\u0447\\u0438\\u043a \\u0421\\u0443\\u0445\\u043d\\u0435\\u0432 \\u0421\\u0435\\u0440\\u0433\\u0435\\u0439 \\u041b\\u0435\\u043e\\u043d\\u0438\\u0434\\u043e\\u0432\\u0438\\u0447.\\n\\u042f \\u0431\\u044b \\u0445\\u043e\\u0442\\u0435\\u043b\\u0430 \\u0443\\u0437\\u043d\\u0430\\u0442\\u044c \\u0431\\u044b\\u043b \\u043b\\u0438 \\u0432\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d \\u0441\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437.\"}, {\"role\": \"user\", \"message\": \"\\u0414\\u0430, \\u0431\\u044b\\u043b.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"notify_condition_1_met\", \"params_as_json\": {}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"notify_condition_1_met\", \"result_value\": \"{\\\"steps\\\":[{\\\"step_latency_secs\\\":0.00006260001100599766,\\\"type\\\":\\\"edge\\\",\\\"edge_id\\\":\\\"edge_collect_to_auth\\\",\\\"target_node_id\\\":\\\"auth_tool_node\\\"},{\\\"step_latency_secs\\\":7.46001023799181e-6,\\\"type\\\":\\\"nested_tools\\\",\\\"node_id\\\":\\\"auth_tool_node\\\",\\\"requests\\\":[],\\\"results\\\":[],\\\"is_successful\\\":true},{\\\"step_latency_secs\\\":0.00005577004048973322,\\\"type\\\":\\\"edge\\\",\\\"edge_id\\\":\\\"edge_auth_success\\\",\\\"target_node_id\\\":\\\"verify_success_node\\\"},{\\\"step_latency_secs\\\":0.004225630022119731,\\\"type\\\":\\\"nested_tools\\\",\\\"node_id\\\":\\\"verify_success_node\\\",\\\"requests\\\":[{\\\"type\\\":\\\"system\\\",\\\"request_id\\\":\\\"tlcal_1101kw4pv9fmej4vf99jn2xg5jst\\\",\\\"tool_name\\\":\\\"transfer_to_agent\\\",\\\"params_as_json\\\":\\\"{\\\\\\\"reason\\\\\\\": \\\\\\\"Transferring to agent as part of a workflow route.\\\\\\\", \\\\\\\"agent_number\\\\\\\": 0, \\\\\\\"agent_id\\\\\\\": \\\\\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\\\\\"}\\\",\\\"tool_has_been_called\\\":true,\\\"tool_details\\\":null}],\\\"results\\\":[{\\\"request_id\\\":\\\"tlcal_1101kw4pv9fmej4vf99jn2xg5jst\\\",\\\"tool_name\\\":\\\"transfer_to_agent\\\",\\\"result_value\\\":\\\"{\\\\\\\"result_type\\\\\\\":\\\\\\\"transfer_to_agent_success\\\\\\\",\\\\\\\"status\\\\\\\":\\\\\\\"success\\\\\\\",\\\\\\\"from_agent\\\\\\\":\\\\\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\\\\\",\\\\\\\"to_agent\\\\\\\":\\\\\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\\\\\",\\\\\\\"to_node\\\\\\\":\\\\\\\"verify_success_node\\\\\\\",\\\\\\\"condition\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"delay_ms\\\\\\\":0,\\\\\\\"transfer_message\\\\\\\":null,\\\\\\\"enable_transferred_agent_first_message\\\\\\\":false,\\\\\\\"branch_info\\\\\\\":null,\\\\\\\"preserve_client_tts_overrides\\\\\\\":false}\\\",\\\"is_error\\\":false,\\\"is_blocked\\\":false,\\\"tool_has_been_called\\\":true,\\\"tool_latency_secs\\\":0.00016127998242154717,\\\"error_type\\\":\\\"\\\",\\\"raw_error_message\\\":\\\"\\\",\\\"dynamic_variable_updates\\\":[],\\\"type\\\":\\\"system\\\",\\\"result\\\":{\\\"result_type\\\":\\\"transfer_to_agent_success\\\",\\\"status\\\":\\\"success\\\",\\\"from_agent\\\":\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\",\\\"to_agent\\\":\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\",\\\"to_node\\\":\\\"verify_success_node\\\",\\\"condition\\\":\\\"\\\",\\\"delay_ms\\\":0,\\\"transfer_message\\\":null,\\\"enable_transferred_agent_first_message\\\":false,\\\"branch_info\\\":null,\\\"preserve_client_tts_overrides\\\":false}}],\\\"is_successful\\\":true}]}\"}]}, {\"role\": \"agent\", \"message\": \"\\u0412\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d \\u0441\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437. \\u0421\\u043f\\u0430\\u0441\\u0438\\u0431\\u043e, \\u0434\\u043e \\u0441\\u0432\\u0438\\u0434\\u0430\\u043d\\u0438\\u044f.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"end_call\", \"params_as_json\": {\"system__message_to_speak\": \"\\u0412\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d \\u0441\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437. \\u0421\\u043f\\u0430\\u0441\\u0438\\u0431\\u043e, \\u0434\\u043e \\u0441\\u0432\\u0438\\u0434\\u0430\\u043d\\u0438\\u044f.\", \"reason\": \"\\u0421\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437 \\u0432\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d.\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"end_call\", \"result_value\": \"{\\\"result_type\\\":\\\"end_call_success\\\",\\\"status\\\":\\\"success\\\",\\\"reason\\\":\\\"\\u0421\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437 \\u0432\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d.\\\",\\\"message\\\":null}\"}]}]}",
+      "system__user_id": "+79536767195",
+      "system__initiator_id": null
+    },
+    "tool_mock_config": {
+      "mocking_strategy": "none",
+      "fallback_strategy": "raise_error",
+      "mocked_tool_names": []
+    }
+  },
+  "environment": "production",
+  "hiding_reason": null,
+  "smb_metadata": null,
+  "conversation_id": "conv_0301kw4pte4kejktccsgg2k777mw",
+  "has_audio": true,
+  "has_user_audio": true,
+  "has_response_audio": true,
+  "transcript": [
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "collect_info_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": "Здравствуйте! Я представляю истца, компанию «Молл», звоню по поводу заявления о выдаче судебного приказа,  ответчик Сухнев Сергей Леонидович.\nЯ бы хотела узнать был ли вынесен судебный приказ.",
+      "multivoice_message": null,
+      "tool_calls": [],
+      "tool_results": [],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 0,
+      "conversation_turn_metrics": {
+        "metrics": {
+          "convai_tts_service_ttfb": {
+            "elapsed_time": 0.20849407196510583
+          }
+        },
+        "convai_asr_provider": null,
+        "convai_tts_model": "eleven_turbo_v2_5",
+        "convai_tts_cascade": null
+      },
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 1,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "user",
+      "agent_metadata": null,
+      "message": "Да, был.",
+      "multivoice_message": null,
+      "tool_calls": [],
+      "tool_results": [],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 15,
+      "conversation_turn_metrics": {
+        "metrics": {
+          "convai_asr_trailing_service_latency": {
+            "elapsed_time": 0.04024821799248457
+          }
+        },
+        "convai_asr_provider": "Scribe v2.2 Realtime",
+        "convai_tts_model": null,
+        "convai_tts_cascade": null
+      },
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": "audio",
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "collect_info_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": null,
+      "multivoice_message": null,
+      "tool_calls": [
+        {
+          "type": "workflow",
+          "request_id": "11340b7a-ce44-4c39-b039-d4e9e7baf4c1",
+          "tool_name": "notify_condition_1_met",
+          "params_as_json": "{}",
+          "tool_has_been_called": true,
+          "tool_details": null
+        }
+      ],
+      "tool_results": [],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 15,
+      "conversation_turn_metrics": null,
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "collect_info_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": null,
+      "multivoice_message": null,
+      "tool_calls": [],
+      "tool_results": [
+        {
+          "request_id": "11340b7a-ce44-4c39-b039-d4e9e7baf4c1",
+          "tool_name": "notify_condition_1_met",
+          "result_value": "{\"steps\":[{\"step_latency_secs\":0.00006260001100599766,\"type\":\"edge\",\"edge_id\":\"edge_collect_to_auth\",\"target_node_id\":\"auth_tool_node\"},{\"step_latency_secs\":7.46001023799181e-6,\"type\":\"nested_tools\",\"node_id\":\"auth_tool_node\",\"requests\":[],\"results\":[],\"is_successful\":true},{\"step_latency_secs\":0.00005577004048973322,\"type\":\"edge\",\"edge_id\":\"edge_auth_success\",\"target_node_id\":\"verify_success_node\"},{\"step_latency_secs\":0.004225630022119731,\"type\":\"nested_tools\",\"node_id\":\"verify_success_node\",\"requests\":[{\"type\":\"system\",\"request_id\":\"tlcal_1101kw4pv9fmej4vf99jn2xg5jst\",\"tool_name\":\"transfer_to_agent\",\"params_as_json\":\"{\\\"reason\\\": \\\"Transferring to agent as part of a workflow route.\\\", \\\"agent_number\\\": 0, \\\"agent_id\\\": \\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\"}\",\"tool_has_been_called\":true,\"tool_details\":null}],\"results\":[{\"request_id\":\"tlcal_1101kw4pv9fmej4vf99jn2xg5jst\",\"tool_name\":\"transfer_to_agent\",\"result_value\":\"{\\\"result_type\\\":\\\"transfer_to_agent_success\\\",\\\"status\\\":\\\"success\\\",\\\"from_agent\\\":\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\",\\\"to_agent\\\":\\\"agent_5801kfdp6zaxeqfr2876ryxskqr5\\\",\\\"to_node\\\":\\\"verify_success_node\\\",\\\"condition\\\":\\\"\\\",\\\"delay_ms\\\":0,\\\"transfer_message\\\":null,\\\"enable_transferred_agent_first_message\\\":false,\\\"branch_info\\\":null,\\\"preserve_client_tts_overrides\\\":false}\",\"is_error\":false,\"is_blocked\":false,\"tool_has_been_called\":true,\"tool_latency_secs\":0.00016127998242154717,\"error_type\":\"\",\"raw_error_message\":\"\",\"dynamic_variable_updates\":[],\"type\":\"system\",\"result\":{\"result_type\":\"transfer_to_agent_success\",\"status\":\"success\",\"from_agent\":\"agent_5801kfdp6zaxeqfr2876ryxskqr5\",\"to_agent\":\"agent_5801kfdp6zaxeqfr2876ryxskqr5\",\"to_node\":\"verify_success_node\",\"condition\":\"\",\"delay_ms\":0,\"transfer_message\":null,\"enable_transferred_agent_first_message\":false,\"branch_info\":null,\"preserve_client_tts_overrides\":false}}],\"is_successful\":true}]}",
+          "is_error": false,
+          "is_blocked": false,
+          "tool_has_been_called": true,
+          "tool_latency_secs": 0.004628380003850907,
+          "error_type": "",
+          "raw_error_message": "",
+          "dynamic_variable_updates": [],
+          "type": "workflow",
+          "result": {
+            "steps": [
+              {
+                "step_latency_secs": 0.00006260001100599766,
+                "type": "edge",
+                "edge_id": "edge_collect_to_auth",
+                "target_node_id": "auth_tool_node"
+              },
+              {
+                "step_latency_secs": 0.00000746001023799181,
+                "type": "nested_tools",
+                "node_id": "auth_tool_node",
+                "requests": [],
+                "results": [],
+                "is_successful": true
+              },
+              {
+                "step_latency_secs": 0.00005577004048973322,
+                "type": "edge",
+                "edge_id": "edge_auth_success",
+                "target_node_id": "verify_success_node"
+              },
+              {
+                "step_latency_secs": 0.004225630022119731,
+                "type": "nested_tools",
+                "node_id": "verify_success_node",
+                "requests": [
+                  {
+                    "type": "system",
+                    "request_id": "tlcal_1101kw4pv9fmej4vf99jn2xg5jst",
+                    "tool_name": "transfer_to_agent",
+                    "params_as_json": "{\"reason\": \"Transferring to agent as part of a workflow route.\", \"agent_number\": 0, \"agent_id\": \"agent_5801kfdp6zaxeqfr2876ryxskqr5\"}",
+                    "tool_has_been_called": true,
+                    "tool_details": null
+                  }
+                ],
+                "results": [
+                  {
+                    "request_id": "tlcal_1101kw4pv9fmej4vf99jn2xg5jst",
+                    "tool_name": "transfer_to_agent",
+                    "result_value": "{\"result_type\":\"transfer_to_agent_success\",\"status\":\"success\",\"from_agent\":\"agent_5801kfdp6zaxeqfr2876ryxskqr5\",\"to_agent\":\"agent_5801kfdp6zaxeqfr2876ryxskqr5\",\"to_node\":\"verify_success_node\",\"condition\":\"\",\"delay_ms\":0,\"transfer_message\":null,\"enable_transferred_agent_first_message\":false,\"branch_info\":null,\"preserve_client_tts_overrides\":false}",
+                    "is_error": false,
+                    "is_blocked": false,
+                    "tool_has_been_called": true,
+                    "tool_latency_secs": 0.00016127998242154717,
+                    "error_type": "",
+                    "raw_error_message": "",
+                    "dynamic_variable_updates": [],
+                    "type": "system",
+                    "result": {
+                      "result_type": "transfer_to_agent_success",
+                      "status": "success",
+                      "from_agent": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+                      "to_agent": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+                      "to_node": "verify_success_node",
+                      "condition": "",
+                      "delay_ms": 0,
+                      "transfer_message": null,
+                      "enable_transferred_agent_first_message": false,
+                      "branch_info": null,
+                      "preserve_client_tts_overrides": false
+                    }
+                  }
+                ],
+                "is_successful": true
+              }
+            ]
+          }
+        }
+      ],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 15,
+      "conversation_turn_metrics": null,
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "verify_success_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": "Вынесен судебный приказ. Спасибо, до свидания.",
+      "multivoice_message": null,
+      "tool_calls": [],
+      "tool_results": [],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 17,
+      "conversation_turn_metrics": {
+        "metrics": {
+          "convai_llm_service_ttf_sentence": {
+            "elapsed_time": 1.357836116978433
+          },
+          "convai_llm_service_ttfb": {
+            "elapsed_time": 1.3574605269823223
+          },
+          "convai_llm_service_tt_last_sentence": {
+            "elapsed_time": 1.5126442110049538
+          },
+          "convai_tts_service_ttfb": {
+            "elapsed_time": 0.10950723499991
+          }
+        },
+        "convai_asr_provider": null,
+        "convai_tts_model": "eleven_turbo_v2_5",
+        "convai_tts_cascade": null
+      },
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "verify_success_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": null,
+      "multivoice_message": null,
+      "tool_calls": [
+        {
+          "type": "system",
+          "request_id": "end_call_340d91a74d8e47d09f51e593895e317a",
+          "tool_name": "end_call",
+          "params_as_json": "{\"system__message_to_speak\": \"\\u0412\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d \\u0441\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437. \\u0421\\u043f\\u0430\\u0441\\u0438\\u0431\\u043e, \\u0434\\u043e \\u0441\\u0432\\u0438\\u0434\\u0430\\u043d\\u0438\\u044f.\", \"reason\": \"\\u0421\\u0443\\u0434\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043f\\u0440\\u0438\\u043a\\u0430\\u0437 \\u0432\\u044b\\u043d\\u0435\\u0441\\u0435\\u043d.\"}",
+          "tool_has_been_called": true,
+          "tool_details": null
+        }
+      ],
+      "tool_results": [],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 17,
+      "conversation_turn_metrics": {
+        "metrics": {
+          "convai_llm_service_ttf_sentence": {
+            "elapsed_time": 1.357836116978433
+          },
+          "convai_llm_service_ttfb": {
+            "elapsed_time": 1.3574605269823223
+          },
+          "convai_llm_tool_request_generation_latency": {
+            "elapsed_time": 0.14250940398778766
+          },
+          "convai_llm_service_tt_last_sentence": {
+            "elapsed_time": 1.5126442110049538
+          },
+          "convai_tts_service_ttfb": {
+            "elapsed_time": 0.10950723499991
+          }
+        },
+        "convai_asr_provider": null,
+        "convai_tts_model": "eleven_turbo_v2_5",
+        "convai_tts_cascade": null
+      },
+      "rag_retrieval_info": null,
+      "llm_usage": null,
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    },
+    {
+      "role": "agent",
+      "agent_metadata": {
+        "agent_id": "agent_5801kfdp6zaxeqfr2876ryxskqr5",
+        "branch_id": "agtbrch_2301ks15jtq9fx9as40ges113fcz",
+        "workflow_node_id": "verify_success_node",
+        "version_id": "agtvrsn_3201kw3ztf2mf76bsnqvdvpm7tx8"
+      },
+      "message": null,
+      "multivoice_message": null,
+      "tool_calls": [],
+      "tool_results": [
+        {
+          "request_id": "end_call_340d91a74d8e47d09f51e593895e317a",
+          "tool_name": "end_call",
+          "result_value": "{\"result_type\":\"end_call_success\",\"status\":\"success\",\"reason\":\"Судебный приказ вынесен.\",\"message\":null}",
+          "is_error": false,
+          "is_blocked": false,
+          "tool_has_been_called": true,
+          "tool_latency_secs": 0.5007705900352448,
+          "error_type": "",
+          "raw_error_message": "",
+          "dynamic_variable_updates": [],
+          "type": "system",
+          "result": {
+            "result_type": "end_call_success",
+            "status": "success",
+            "reason": "Судебный приказ вынесен.",
+            "message": null
+          }
+        }
+      ],
+      "feedback": null,
+      "llm_override": null,
+      "time_in_call_secs": 20,
+      "conversation_turn_metrics": null,
+      "rag_retrieval_info": null,
+      "llm_usage": {
+        "model_usage": {
+          "gemini-2.5-flash": {
+            "input": {
+              "tokens": 642,
+              "price": 0.0000963
+            },
+            "input_cache_read": {
+              "tokens": 2461,
+              "price": 0
+            },
+            "input_cache_write": {
+              "tokens": 0,
+              "price": 0
+            },
+            "output_total": {
+              "tokens": 45,
+              "price": 0.000027
+            }
+          }
+        }
+      },
+      "interrupted": false,
+      "original_message": null,
+      "source_medium": null,
+      "source_event_id": 98,
+      "used_static_kb_document_ids": [],
+      "analysis": null,
+      "user_identifier": null,
+      "file_input": null,
+      "contextual_update_info": null,
+      "config_snapshot_id": null
+    }
+  ],
+  "tag_ids": [],
+  "realtime_config_snapshots": null,
+  "otlp_traces": null
+}
