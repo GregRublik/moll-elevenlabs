@@ -3,7 +3,7 @@ import asyncio
 from aiohttp import ClientSession
 from services.bitrix import BitrixSudozvonService
 from services.elevenlabs import ElevenlabsService
-from constants import PAUSE_BETWEEN_CALLS, variants, SECOND_STAGE
+from constants import PAUSE_BETWEEN_CALLS, variants, SECOND_STAGE, FIRST_STAGE
 
 from schemas.out_call import OutCall
 
@@ -19,7 +19,7 @@ class OrchestratorService:
         self.elevenlabs_service: ElevenlabsService = ElevenlabsService(session)
 
     async def process(self, ):
-        elements = await self.sudozvon_service.get_all()
+        elements = await self.sudozvon_service.get_by_stage(FIRST_STAGE)
         await asyncio.gather(*[self.process_single_element(element) for element in elements])
 
 

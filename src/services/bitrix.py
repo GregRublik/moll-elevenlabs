@@ -69,38 +69,6 @@ class BitrixSudozvonService(BitrixService):
         )
         return response
 
-    async def get_all(self, start: Optional[int] = 0):
-        response = await self.send_request(
-            "crm.item.list",
-            json={
-                "entityTypeId": self.fields.entity_type_id,
-                "select": [
-                    "id",
-                    self.fields.stage_id,
-                    self.fields.date_application,
-                    self.fields.sposob,
-                    self.fields.application_type,
-                    self.fields.what_ask,
-                    self.fields.fio,
-                    self.fields.court_name,
-                    self.fields.address,
-                    self.fields.delo_num,
-                    self.fields.uid,
-                    self.fields.phone,
-                    self.fields.counter,
-                ],
-                "filter": {
-                    "ID": 786,
-                    # "stageId": "DT1150_170:NEW", # только те которые на первой стадия (для тестов скрыл)
-                },
-                "start": start
-            }
-        )
-        try:
-            return response["result"]["items"]
-        except KeyError:
-            print(f"error response: {response}")
-            raise
 
     async def get_by_stage(self, stage_id: str, start: Optional[int] = 0):
         response = await self.send_request(
@@ -124,6 +92,7 @@ class BitrixSudozvonService(BitrixService):
                     self.fields.counter,
                 ],
                 "filter": {
+                    "ID": 786,
                     "stageId": stage_id,
                 },
                 "start": start
