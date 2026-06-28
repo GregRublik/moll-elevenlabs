@@ -93,7 +93,7 @@ class BitrixSudozvonService(BitrixService):
                 ],
                 "filter": {
                     "ID": 786,
-                    "stageId": stage_id,
+                    # "stageId": stage_id,
                 },
                 "start": start
             }

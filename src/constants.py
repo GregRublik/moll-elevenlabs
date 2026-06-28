@@ -37,3 +37,7 @@ class BitrixSudozvonConstants:
 
     conversation_id = "ufCrm155_1782630921152" # id обсуждения
     counter = "ufCrm155_1782631398933" # счетчик количества попыток звонков
+    result_call = "ufCrm155_1782638612" # результат звонка
+
+    gpt_response = "ufCrm155_1763363331" # наверное краткий результат
+    call_time = "ufCrm155_1769783769" # длительность звонка
