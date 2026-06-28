@@ -15,17 +15,13 @@ class ElevenlabsSettings(BaseSettings):
 
     model_config = SettingsConfigDict(env_prefix="ELEVENLABS_", env_file=".env", extra="ignore")
 
-class SIPSettings(BaseSettings):
-    pass
 
 class Settings(BaseSettings):
     bitrix: BitrixSettings
-    sip: SIPSettings
     elevenlabs: ElevenlabsSettings
 
 
 settings = Settings(
     bitrix=BitrixSettings(),
-    sip=SIPSettings(),
     elevenlabs=ElevenlabsSettings(),
 )
