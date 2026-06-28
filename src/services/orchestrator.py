@@ -1,6 +1,9 @@
+import asyncio
+
 from aiohttp import ClientSession
 from services.bitrix import BitrixSudozvonService
 from services.elevenlabs import ElevenlabsService
+from constants import PAUSE_BETWEEN_CALLS
 
 from schemas.out_call import OutCall
 
@@ -17,11 +20,11 @@ class OrchestratorService:
 
     async def process(self, ):
         elements = await self.sudozvon_service.get_all()
-        for element in elements:
-            await self.process_single_element(element)
+        await asyncio.gather(*[self.process_single_element(element) for element in elements])
 
 
     async def process_single_element(self, element):
+        print(element)
 
         variants = [
             "Заседание назначено на какую-то конкретную дату",
@@ -51,15 +54,27 @@ class OrchestratorService:
             uid=element.get(f"{self.sudozvon_service.fields.uid}"),
         )
 
-        response = await self.elevenlabs_service.outbound_call(call_data)
-        if response.get("success"): # на звонок ответили, значит сохраняем conversation_id в битрикс
-            await self.sudozvon_service.change_one(
-                element.get("id"),
-                {
-                    self.sudozvon_service.fields.conversation_id: response.get("conversation_id")
-                }
-            )
+        counter = int(element.get(f"{self.sudozvon_service.fields.counter}", 0)) # количество уже сделанных попыток
+
+        while counter <= 10:
+            counter += 1
+            response = await self.elevenlabs_service.outbound_call(call_data)
+            if response.get("success"): # на звонок ответили, значит сохраняем conversation_id в битрикс
+                await self.sudozvon_service.change_one(
+                    element.get("id"),
+                    {
+                        self.sudozvon_service.fields.conversation_id: response.get("conversation_id"),
+                        self.sudozvon_service.fields.counter: str(counter),
+                    }
+                )
+            else:
+                await self.sudozvon_service.change_one(
+                    element.get("id"),
+                    {
+                        self.sudozvon_service.fields.counter: str(counter),
+                    }
+                )
+            await asyncio.sleep(PAUSE_BETWEEN_CALLS)
 
         # response = await self.elevenlabs_service.get_conversation("conv_0301kw4pte4kejktccsgg2k777mw")
-
         # print(response)

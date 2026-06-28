@@ -86,7 +86,8 @@ class BitrixSudozvonService(BitrixService):
                     self.fields.address,
                     self.fields.delo_num,
                     self.fields.uid,
-                    self.fields.phone
+                    self.fields.phone,
+                    self.fields.counter,
                 ],
                 "filter": {
                     "ID": 786,

@@ -1,3 +1,5 @@
+PAUSE_BETWEEN_CALLS = 3600 # в секундах 3600 - 1ч
+
 class BitrixSudozvonConstants:
     entity_type_id = 1150
 
