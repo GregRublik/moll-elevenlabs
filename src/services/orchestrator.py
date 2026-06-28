@@ -64,5 +64,11 @@ class OrchestratorService:
                 )
             await asyncio.sleep(PAUSE_BETWEEN_CALLS)
 
-        # response = await self.elevenlabs_service.get_conversation("conv_0301kw4pte4kejktccsgg2k777mw")
-        # print(response)
+
+    async def process_conversations(self):
+        elements = await self.sudozvon_service.get_by_stage(SECOND_STAGE)
+        for element in elements:
+            conversation_id = element.get(f"{self.sudozvon_service.fields.conversation_id}")
+            if conversation_id:
+                conversation = await self.elevenlabs_service.get_conversation(conversation_id)
+                # conversation = await self.elevenlabs_service.get_conversation("conv_0301kw4pte4kejktccsgg2k777mw")
