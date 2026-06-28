@@ -3,7 +3,7 @@ import asyncio
 from aiohttp import ClientSession
 from services.bitrix import BitrixSudozvonService
 from services.elevenlabs import ElevenlabsService
-from constants import PAUSE_BETWEEN_CALLS
+from constants import PAUSE_BETWEEN_CALLS, variants, SECOND_STAGE
 
 from schemas.out_call import OutCall
 
@@ -26,20 +26,6 @@ class OrchestratorService:
     async def process_single_element(self, element):
         print(element)
 
-        variants = [
-            "Заседание назначено на какую-то конкретную дату",
-            "Заседание прошло",
-            "Заявление возвращено",
-            "Заявление отклонено",
-            "Вынесен судебный приказ",
-            "Заседание еще не назначено",
-            "Заседание уже состоялось",
-            "Вынесено решение",
-            "Информации пока нет, необходимо позвонить позднее",
-            "Это неверный судебный участок",
-            "Нужно перезвонить по другому номеру",
-            "Нужно перезвонить в другое время"
-        ]
         call_data = OutCall(
             phone=element.get(f"{self.sudozvon_service.fields.phone}"),
             date_application=element.get(f"{self.sudozvon_service.fields.date_application}"),
@@ -65,8 +51,10 @@ class OrchestratorService:
                     {
                         self.sudozvon_service.fields.conversation_id: response.get("conversation_id"),
                         self.sudozvon_service.fields.counter: str(counter),
+                        self.sudozvon_service.fields.stage_id: SECOND_STAGE # меняем стадию на "успешную"
                     }
                 )
+                break # выходим из цикла
             else:
                 await self.sudozvon_service.change_one(
                     element.get("id"),
